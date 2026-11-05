@@ -1,5 +1,5 @@
 name: "liquid_glass_admin_dashboard"
-title: "Liquid Glass Admin Dashboard"
-description: "Build an e-commerce admin dashboard in iPhone-style liquid glass, with a sales overview, orders, products, and a drag-and-drop packing board."
+title: "Liquid Glass Finance Admin Dashboard"
+description: "Build a finance admin dashboard in iPhone-style liquid glass, with cash position, revenue and expenses, invoices, transactions, and an invoice approval board."
 category: "Work and knowledge"
 include_in_prompt: false
